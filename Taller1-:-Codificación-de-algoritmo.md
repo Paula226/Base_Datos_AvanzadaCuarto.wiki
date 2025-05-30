@@ -73,3 +73,8 @@ run:
 ```
 
 Aprendí cómo funciona la función merge, que es parte fundamental del ordenamiento por mezcla (Merge Sort). Para que el arreglo completo quede ordenado, debo aplicar mergeSort recursivamente, no solo una mezcla.
+
+Dividí el arreglo en dos partes: {12, 11, 13} y {5, 6, 7}.
+Usé arreglos temporales para guardar esas partes.
+Luego comparé y mezclé los valores en orden.
+
