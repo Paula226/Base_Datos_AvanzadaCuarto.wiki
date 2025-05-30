@@ -9,27 +9,27 @@ La **notación asintótica** es una forma de describir el comportamiento del tie
 
 ---
 
-## 🎯 ¿Para qué sirve?
+##  ¿Para qué sirve?
 - Permite **comparar algoritmos independientemente del hardware**.
 - Se enfoca en la **eficiencia a gran escala** y no en factores como la implementación, el lenguaje o el compilador.
 
 ---
 
-## ⚠️ Factores que pueden influir (aunque no se consideran en la notación asintótica)
+##  Factores que pueden influir (aunque no se consideran en la notación asintótica)
 - La velocidad de la computadora.
 - El lenguaje de programación y el compilador.
 - Otros factores de implementación.
 
 ---
 
-## 🧮 Ejemplo
+##  Ejemplo
 Un algoritmo realiza: `2n² + 3n + 5` operaciones.  
 Su notación asintótica es: **O(n²)**  
 🔍 Porque a medida que n crece, el término cuadrático (`n²`) domina el comportamiento.
 
 ---
 
-## 🅾️ Notación O (Big O)
+##  Notación O (Big O)
 
 ### 📌 Definición
 - Describe el **límite superior** del tiempo de ejecución de un algoritmo.
@@ -49,13 +49,13 @@ Su notación asintótica es: **O(n²)**
 ### 📌 ¿Para qué sirve?
 - Asegura que un algoritmo **no se comportará peor** que cierto límite de tiempo.
 
-### 🧪 Ejemplo
+###  Ejemplo
 Una **búsqueda lineal** recorre todos los elementos de una lista:  
 ➡️ **O(n)**
 
 ---
 
-## 🧿 Notación Ω (Omega)
+## Notación Ω (Omega)
 
 ### 📌 Definición
 - Representa el **límite inferior** del tiempo de ejecución.
@@ -76,7 +76,7 @@ Donde:
 - Permite saber **qué tan eficiente puede llegar a ser** un algoritmo.
 - Útil para establecer **límites mínimos de eficiencia**.
 
-### 🧪 Ejemplo
+###  Ejemplo
 En **búsqueda lineal**, si el valor está al inicio de la lista:  
 ➡️ **Ω(1)** (una sola comparación)
 
@@ -89,14 +89,14 @@ En **búsqueda lineal**, si el valor está al inicio de la lista:
 - Combina el **límite superior** (O) y el **inferior** (Ω).
 - Se dice que un algoritmo tiene **Θ(f(n))** si **su crecimiento es igual** a `f(n)`.
 
-### 🧠 Notación formal
+###  Notación formal
 Θ(f(n)) = O(f(n)) ∩ Ω(f(n))
 
-### 📌 ¿Para qué sirve?
+### ¿Para qué sirve?
 - Describe el **comportamiento más representativo** del algoritmo.
 - Es útil cuando **el algoritmo siempre se comporta igual** sin importar la entrada.
 
-### 🧪 Ejemplo
+###  Ejemplo
 Un algoritmo que siempre realiza `n` operaciones:  
 ➡️ **Θ(n)**
 
@@ -111,7 +111,7 @@ Un algoritmo que siempre realiza `n` operaciones:
 ### 📌 ¿Para qué sirve?
 - Permite analizar algoritmos **que se comportan distinto según la entrada**.
 
-### 🧪 Ejemplo
+###  Ejemplo
 En el algoritmo de **Quicksort**:
 - **Mejor caso** (el pivote divide en partes iguales): O(n log n)
 - **Peor caso** (lista ya ordenada): O(n²)
