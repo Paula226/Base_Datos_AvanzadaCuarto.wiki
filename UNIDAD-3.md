@@ -17,7 +17,7 @@ Las estructuras de control son bloques que definen **cómo se ejecutan las instr
 #### 📌 Definición
 Se ejecutan **una tras otra**, en el **orden en que están escritas**, sin tomar decisiones ni hacer repeticiones.
 
-####¿Para qué sirve?
+#### ¿Para qué sirve?
 - Para realizar **acciones básicas y directas**.
 - Ideal cuando **no hay condiciones ni ciclos** involucrados.
 
