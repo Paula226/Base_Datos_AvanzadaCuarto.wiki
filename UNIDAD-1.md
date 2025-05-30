@@ -3,9 +3,9 @@
 
 # 📚 **Análisis de algoritmos** 💻
 
-## 🧠 **Unidad 1**
+##  **Unidad 1**
 
-### ❓ **Algoritmos**
+###  **Algoritmos**
 
 **¿Qué son los algoritmos?**
 Los algoritmos son un conjunto de reglas para efectuar algún cálculo, bien sea a mano, o más frecuentemente en una máquina. 🤖
@@ -18,11 +18,11 @@ Son útiles para:
 - **Optimizar tareas**: Ayudan a mejorar la eficiencia de procesos y reducir el tiempo necesario para completar las tareas.
 - **Desarrollar software**: Son la base sobre la cual se construyen programas y aplicaciones.
 
-En esencia, los algoritmos permiten que la tecnología funcione de manera ordenada y efectiva, facilitando muchas de las tareas que realizamos a diario. ⚙️
+En esencia, los algoritmos permiten que la tecnología funcione de manera ordenada y efectiva, facilitando muchas de las tareas que realizamos a diario. 
 
 ---
 
-## 🧩 **Partes de un algoritmo**:
+##  **Partes de un algoritmo**:
 
 1. **Entrada**: Los datos o información que el algoritmo necesita para empezar. 📥
 2. **Proceso**: Las instrucciones o pasos que se seguirán para transformar la entrada en salida. 🔄
@@ -31,7 +31,7 @@ En esencia, los algoritmos permiten que la tecnología funcione de manera ordena
 
 ---
 
-## 🔍 **Tipos de algoritmos**:
+##  **Tipos de algoritmos**:
 
 1. **Algoritmos de búsqueda**: Utilizados para encontrar elementos en una colección de datos, como por ejemplo una búsqueda binaria.
 2. **Algoritmos de ordenamiento**: Se usan para organizar datos en orden específico, como por ejemplo ordenamiento por burbuja o quicksort.
@@ -41,7 +41,7 @@ En esencia, los algoritmos permiten que la tecnología funcione de manera ordena
 
 ---
 
-## 🤖 **Algoritmia**
+##  **Algoritmia**
 Es el estudio de los algoritmos.
 
 - La ciencia que permite evaluar los efectos de factores externos sobre los algoritmos disponibles.
@@ -50,24 +50,24 @@ Es el estudio de los algoritmos.
 **En conclusión podemos decir que:**
 
 - La algoritmia estudia las propiedades de los algoritmos y nos ayuda a elegir la solución más adecuada en cada situación.
-- Es una buena elección para ahorrar **tiempo** y **dinero** 💸.
-- Es una buena elección ya que marca la diferencia entre poder resolver un problema y no poder hacerlo. 🤯
+- Es una buena elección para ahorrar **tiempo** y **dinero**.
+- Es una buena elección ya que marca la diferencia entre poder resolver un problema y no poder hacerlo. 
 
 ---
 
-## ⚡ **Eficiencia de algoritmos**
+## **Eficiencia de algoritmos**
 Un algoritmo debe ser rápido y usar la menor cantidad de recursos. Es una relación entre los recursos consumidos, principalmente tiempo y memoria, versus los productos obtenidos.
 
 La eficiencia de algoritmos se refiere a qué tan bien realiza su tarea utilizando la menor cantidad posible de recursos, como tiempo de ejecución y memoria. En pocas palabras, se podría decir que es lograr el propósito del algoritmo de manera rápida y con un uso óptimo de recursos. ⏱️
 
 ---
 
-## 🧮 **Análisis de algoritmos**
+##  **Análisis de algoritmos**
 Fue creado por **Donald Knuth** y se refiere al proceso de encontrar la complejidad computacional de un algoritmo que resuelve un problema computacional dado, con el objetivo de proporcionar estimaciones teóricas de los recursos que necesita.
 
 ---
 
-## 🧐 **Tipos de análisis**
+##  **Tipos de análisis**
 
 1. **Análisis teórico** 📊
    Consiste en analizar el comportamiento del algoritmo en función de su rendimiento bajo condiciones extremas, como el tamaño máximo de entrada. Utiliza notaciones O(n) para describir la complejidad temporal y espacial.
@@ -138,7 +138,7 @@ Fue creado por **Donald Knuth** y se refiere al proceso de encontrar la compleji
 
 ---
 
-### 🧮 **Tipos de análisis:**
+###  **Tipos de análisis:**
 
 - **Peor caso**: Indica el mayor tiempo obtenido, considerando todas las entradas posibles.
 - **Mejor caso**: Indica el menor tiempo obtenido, considerando todas las entradas posibles.
@@ -146,7 +146,7 @@ Fue creado por **Donald Knuth** y se refiere al proceso de encontrar la compleji
 
 ---
 
-## 🔢 **Notación Matemática en Algoritmos**
+## **Notación Matemática en Algoritmos**
 
 **Símbolos y conceptos importantes:**
 
