@@ -1,4 +1,4 @@
-## Propósito de la unidad (continuación)
+## Propósito de la unidad
 
 Esta sección busca profundizar en los algoritmos probabilistas, su eficiencia en problemas complejos y su aplicación en simulaciones y estimaciones, como en física, economía o inteligencia artificial, donde los métodos deterministas son menos prácticos.
 
