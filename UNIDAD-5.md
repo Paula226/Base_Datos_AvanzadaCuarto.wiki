@@ -1,4 +1,4 @@
-# Búsqueda Binaria: Resumen
+# Búsqueda Binaria
 
 La **búsqueda binaria** aplica la estrategia **Divide y Vencerás** para localizar eficientemente un elemento en una colección ordenada. 
 
