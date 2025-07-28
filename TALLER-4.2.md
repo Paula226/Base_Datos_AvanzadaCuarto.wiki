@@ -1,0 +1,5 @@
+![Imagen de WhatsApp 2025-07-28 a las 00 29 46_f5a4f2eb](https://github.com/user-attachments/assets/370bc95f-b60a-4aad-8bfb-3c24744a8179)
+![Imagen de WhatsApp 2025-07-28 a las 00 29 46_7165ae23](https://github.com/user-attachments/assets/303cc117-5a9d-4ee5-b446-71b3f4a3830c)
+![Imagen de WhatsApp 2025-07-28 a las 00 29 47_4a3456c0](https://github.com/user-attachments/assets/b788464b-efd4-4ae4-bde7-e909e22e8f96)
+![Imagen de WhatsApp 2025-07-28 a las 00 29 47_97aa5da0](https://github.com/user-attachments/assets/fbbcd517-f392-4ee6-8436-83de45948153)
+![Imagen de WhatsApp 2025-07-28 a las 00 29 47_89748caf](https://github.com/user-attachments/assets/2a75c2b2-2ab0-46f7-b2ca-fcaf8e0cd5a0)
