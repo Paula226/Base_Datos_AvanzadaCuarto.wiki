@@ -72,3 +72,16 @@ El **algoritmo de Prim** es un enfoque **voraz** para encontrar el **Árbol de E
 ### Grafo Dirigido 
 
 <img width="662" height="448" alt="Captura de pantalla 2025-07-27 221302" src="https://github.com/user-attachments/assets/3ece0190-238a-4c60-8139-afa96f82c571" />
+
+### Bibliografias:
+•	TecnoDigital. (2025, enero 22). Algoritmo de Prim: Explicación y ejemplos claros. Informatec Digital. https://informatecdigital.com/algoritmo-de-prim/
+
+
+•	AcademiaLab. (s.f.). Grafo dirigido. https://academia-lab.com/enciclopedia/grafo-dirigido/
+
+
+•	StudySmarter. (2024, junio 17). Grafos dirigidos: Teoría, aplicaciones. https://www.studysmarter.es/resumenes/matematicas/matematicas-discretas/grafos-dirigidos/
+
+
+•	Universidad Nacional de La Plata. (2016). Algoritmo de Prim [Objeto de aprendizaje]. SEDICI. http://sedici.unlp.edu.ar/handle/10915/61275
+
